@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+iris_model.joblib
+outputs/
+.ipynb_checkpoints/
+.DS_Store
